@@ -1,0 +1,1 @@
+﻿Only real issues were the shadow with texture and the glass shaders, which needed some edits to work properly. Aside from this, the water shader looked cool attached to planes, but attached to other objects looked very unique and interesting.
